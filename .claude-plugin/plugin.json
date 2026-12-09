@@ -1,0 +1,40 @@
+{
+  "name": "mymarketer",
+  "version": "1.0.0",
+  "description": "Write landing page structures, ad copy, SEO articles, email/LINE sequences and X posts grounded in your MyMarketer project, and get marketing consultation.",
+  "author": {
+    "name": "株式会社WHAT",
+    "email": "support@mymarketer.jp",
+    "url": "https://mymarketer.jp"
+  },
+  "homepage": "https://mymarketer.jp/connect/claude",
+  "repository": "https://github.com/MyMarketer-org/mymarketer-claude-plugin",
+  "license": "LicenseRef-MyMarketer-Proprietary",
+  "keywords": [
+    "marketing",
+    "landing-page",
+    "ad-copy",
+    "seo",
+    "japanese"
+  ],
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://mymarketer.jp/privacy",
+  "termsOfServiceUrl": "https://mymarketer.jp/terms",
+  "supportUrl": "https://mymarketer.jp/contact",
+  "documentationUrl": "https://mymarketer.jp/connect/claude",
+  "skills": "./skills/",
+  "mcpServers": {
+    "mymarketer": {
+      "type": "http",
+      "url": "https://api.mymarketer.jp/mcp/claude",
+      "oauth": {
+        "scopes": "mcp:read mcp:write mcp:free-skills"
+      }
+    }
+  },
+  "network": {
+    "hosts": [
+      "api.mymarketer.jp"
+    ]
+  }
+}
