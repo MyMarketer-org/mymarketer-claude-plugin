@@ -17,7 +17,7 @@
     "seo",
     "japanese"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://mymarketer.jp/privacy",
   "termsOfServiceUrl": "https://mymarketer.jp/terms",
   "supportUrl": "https://mymarketer.jp/contact",
@@ -31,10 +31,5 @@
         "scopes": "mcp:read mcp:write mcp:free-skills"
       }
     }
-  },
-  "network": {
-    "hosts": [
-      "api.mymarketer.jp"
-    ]
   }
 }
