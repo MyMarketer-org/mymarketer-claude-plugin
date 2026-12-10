@@ -1,5 +1,6 @@
 {
   "name": "mymarketer",
+  "displayName": "MyMarketer",
   "version": "1.0.0",
   "description": "Write landing page structures, ad copy, SEO articles, email/LINE sequences and X posts grounded in your MyMarketer project, and get marketing consultation.",
   "author": {
