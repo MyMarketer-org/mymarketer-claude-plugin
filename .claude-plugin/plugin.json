@@ -1,11 +1,10 @@
 {
   "name": "mymarketer",
   "displayName": "MyMarketer",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Write landing page structures, ad copy, SEO articles, email/LINE sequences and X posts grounded in your MyMarketer project, and get marketing consultation.",
   "author": {
     "name": "株式会社WHAT",
-    "email": "support@mymarketer.jp",
     "url": "https://mymarketer.jp"
   },
   "homepage": "https://mymarketer.jp/connect/claude",
