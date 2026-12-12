@@ -1,6 +1,16 @@
 # MyMarketer for Claude
 
-MyMarketer is a marketing workspace for small businesses and marketing agencies. This plugin adds six writing and consultation skills to Claude and connects Claude to your MyMarketer account, so drafts are grounded in the strategy, target customers and customer research saved in your project.
+MyMarketer is a marketing workspace for small businesses and marketing agencies. This plugin adds six writing and consultation skills to Claude and connects Claude to your MyMarketer account, so drafts are grounded in the available information for the project you choose.
+
+## Add to Claude Code
+
+In a Claude Code session that supports `--marketplace`, run this command and review the source before trusting it:
+
+```text
+/plugin install mymarketer --marketplace MyMarketer-org/mymarketer-claude-plugin
+```
+
+This installs the plugin from MyMarketer’s own GitHub repository. Sign in to MyMarketer when prompted, check the project and permissions, then ask for a draft. If a connection needs attention, open `/mcp` in Claude Code. Installation alone does not grant project access or start a job.
 
 ## Skills
 
@@ -13,19 +23,25 @@ MyMarketer is a marketing workspace for small businesses and marketing agencies.
 | email-line-sequence | Short email / LINE nurture sequences |
 | x-content | X (Twitter) posts and threads |
 
-## What this plugin connects to and sends
+## Try it
 
-- **One remote MCP server:** `https://api.mymarketer.jp/mcp/claude`, operated by MyMarketer (株式会社WHAT). You sign in with OAuth and choose which projects Claude may access and whether it may only read or also save.
-- **What is fetched:** each skill reads its full writing guide from that server, plus the project context you authorized (strategy, target customers, customer research, past deliverables).
-- **What is sent:** the project IDs and guide pages Claude requests, and, only when you allow saving, the deliverables or notes Claude saves to your project.
-- **Nothing runs locally.** The plugin contains no hooks, scripts or executables.
-- Publishing, ad delivery, sending messages and spending are never performed by this plugin.
+Replace 「青空教室」 with the name of a project you authorized.
 
-You can revoke access at any time from MyMarketer's Settings > Integrations.
+- MyMarketerの「青空教室」で、無料体験の広告の見出しと本文を3案作って。
+- MyMarketerの「青空教室」で、説明会の申込後に送るメールを3通下書きして。
+- MyMarketerの「青空教室」で、保護者の不安に答えるLPの構成を作って。
+
+## Connection and data use
+
+- The plugin uses one OAuth connection to `https://api.mymarketer.jp/mcp/claude` operated by MyMarketer (株式会社WHAT). Check the permissions shown before allowing access. The service requests read and write scopes. These six skills only read and reply in the conversation.
+- Select the project you want to use. Free users need project consultation access, including the project, and permission to produce drafts. Personal consultation alone does not give project access. A paid project connection uses its own project list and customer overview.
+- The plugin requests the authorized project list, then sends the selected project ID to read that project's context. For paid project access it also sends the skill ID and protocol version to verify access using metadata. Writing instructions are included in the plugin. It does not download or execute remote guides.
+- Claude receives available project information such as business details, customer research or consultation notes. Only use projects you are allowed to share with Claude. If a project is missing, check the account and grant in `/mcp`. Access can be revoked in MyMarketer's Settings > Integrations.
+- The package contains no hooks, scripts or executables. These skills do not save a draft, create a work record, produce media, send messages, publish, or spend money.
 
 ## Requirements
 
-A MyMarketer account (free sign-up at https://mymarketer.jp). A free account can use the consultation and writing guides; paid plans add saving to shared projects.
+A MyMarketer account with the applicable project permissions. Sign in at https://mymarketer.jp.
 
 ## Links
 

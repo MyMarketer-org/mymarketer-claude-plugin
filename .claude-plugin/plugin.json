@@ -1,7 +1,7 @@
 {
   "name": "mymarketer",
   "displayName": "MyMarketer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Write landing page structures, ad copy, SEO articles, email/LINE sequences and X posts grounded in your MyMarketer project, and get marketing consultation.",
   "author": {
     "name": "株式会社WHAT",
@@ -29,7 +29,7 @@
       "type": "http",
       "url": "https://api.mymarketer.jp/mcp/claude",
       "oauth": {
-        "scopes": "mcp:read mcp:write mcp:free-skills"
+        "scopes": "mcp:read mcp:write"
       }
     }
   }
